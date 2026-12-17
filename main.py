@@ -1,7 +1,10 @@
-"""Write the entry line to /output/entry.txt."""
+"""Write the entry line to /output/entry.txt.
+
+One excuse: the last cookie should not spend Christmas alone.
+"""
 import os
 
-LINE = "In my defense, it was the last cookie, it was Christmas, and nobody should spend the holidays alone."
+LINE = 'In my defense, it was the last cookie, it was Christmas, and nobody should spend the holidays alone.'
 
 
 def main():
